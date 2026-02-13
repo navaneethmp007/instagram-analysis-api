@@ -13,7 +13,7 @@ CORS(app, resources={r"/*": {"origins": cors_origins}})
 
 # Read API key and runtime settings from environment variables
 API_KEY = os.environ.get("INSTA_API_KEY", "your-secret-api-key-here")
-PORT = int(os.environ.get("PORT", "8000"))
+PORT = int(os.environ.get("PORT", "8080"))
 DEBUG = os.environ.get("DEBUG", "false").lower() in ("1", "true", "yes")
 
 
